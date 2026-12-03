@@ -1,3 +1,6 @@
+//Escreva um programa que leia a quantidade de gols, a quantidade de penalidades, a altura, o peso, a idade e a quantidade de presenças de um jogador. O programa deve calcular e exibir a nota de avaliação do jogador conforme as seguintes regras:
+//• Se o jogador tiver feito mais de 10 gols OU cometido no máximo 5 penalidades, a avaliação será: ((gols + presenças)/4 + (altura + peso)/5) - idade.
+//• Caso contrário, a avaliação será: ((gols + presenças) - penalidades)/4 + (altura + peso)/5) - idade
 Console.WriteLine("Quantos gols o jogador fez?");
 
 int qtdgols = Convert.ToInt32(Console.ReadLine());
@@ -40,4 +43,4 @@ avaliacao = (qtdgols + qtdpresencas - qtdpenalidades) / 4 + ((altura + peso) / 5
 
 }
 
-Console.WriteLine("O resultado da avaliação foi: avaliacao); 
+Console.WriteLine("O resultado da avaliação foi: " + avaliacao); 
