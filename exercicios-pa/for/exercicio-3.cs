@@ -1,16 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿//Escreva um programa que leia o salário de 100 funcionários e calcule o novo salário com reajuste de acordo com as seguintes regras://
+//• Salários acima de R$ 25.000,00: aumento de 20%;//
+//• Salários entre R$ 10.000,00 e R$ 25.000,00 (inclusive): aumento de 30%;//
+//• Salários abaixo de R$ 10.000,00: aumento de 55%.//
+//Ao final de cada leitura, exiba o salário reajustado.//
 
-namespace exercício___3
-{
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
-       for(int funcionarios  = 1; funcionarios < 101; funcionarios++)
+
+for (int funcionarios  = 1; funcionarios < 101; funcionarios++)
             {
                 Console.WriteLine("Funcionário " + funcionarios + " - Qual o seu salário?");
                 double salario = Convert.ToDouble(Console.ReadLine());
