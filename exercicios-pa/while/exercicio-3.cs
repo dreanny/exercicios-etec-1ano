@@ -1,15 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace imprimir_x
-{
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
+//Calcular e imprimir X para X = A + B, enquanto A for positivo.//
             Console.WriteLine("Digite um número A");
             double a = Convert.ToDouble(Console.ReadLine());
         while (a>0)
@@ -24,6 +14,4 @@ namespace imprimir_x
             a = Convert.ToDouble(Console.ReadLine());
             }
             
-        }
-    }
-}
+      
