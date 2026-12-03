@@ -1,15 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace numeros_pares
-{
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
+//Escreva um programa que imprima (ou exiba) na tela todos os números pares entre 3250 e 4000.//
 
             for (int i = 3250; i < 4001; i++)
             {
@@ -19,6 +8,4 @@ namespace numeros_pares
                     Console.WriteLine(i);
                 }
             }
-        }
-    }
-}
+        
