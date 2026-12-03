@@ -1,15 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+//Calcular e exibir o resultado do cálculo 2xA, para A no intervalo de 50 até 100, com incremento 2.//
 
-namespace calculo_2xa
-{
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
             int a = 50;
 
             while (a <= 100)
@@ -19,6 +9,3 @@ namespace calculo_2xa
                 Console.WriteLine(2+ "x" +a+ "="+ resultado);
                 a = a + 2;
             }
-        }
-    }
-}
