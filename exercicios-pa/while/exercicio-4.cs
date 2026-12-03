@@ -1,15 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+//Faça um programa que receba números consecutivos do usuário e os exiba, enquanto o número digitado for inferior a 3 dúzias.// 
 
-namespace nums_consecutivos
-{
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
             Console.WriteLine("Digite um número");
             int numero = Convert.ToInt32(Console.ReadLine());
             while (numero < (36))
@@ -18,6 +8,4 @@ namespace nums_consecutivos
                 Console.WriteLine("Digite o próximo número");
             numero = Convert.ToInt32(Console.ReadLine());
             }
-        }
-    }
-}
+        
