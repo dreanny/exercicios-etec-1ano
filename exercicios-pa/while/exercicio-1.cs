@@ -1,3 +1,6 @@
+//Escreva um programa que leia vários números inteiros digitados pelo usuário até que ele digite 0. Ao final, o programa deve mostrar a soma de todos os números digitados.//
+
+
 {
     int numero = 1;
     int soma = 0;
