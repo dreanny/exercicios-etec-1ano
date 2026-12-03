@@ -1,17 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace exercício_1
-{
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
+//Escreva um programa que imprima (ou exiba) na tela todos os números inteiros de 900 até 1500.//
             for (int i = 900; i < 1501; i++)
             { Console.WriteLine (i); }
-        }
-    }
-}
+      
