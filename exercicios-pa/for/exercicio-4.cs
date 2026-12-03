@@ -1,16 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace exercício_3
-{
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
-            for (int prontuario = 1; prontuario < 11; prontuario++)
+//Escreva um programa que leia o tempo de serviço (em anos) e o número de faltas de 10 funcionários (identificados pelo número de prontuário de 1 a 10). O programa deve calcular e exibir a pontuação de cada funcionário seguindo as regras://
+//• Se o funcionário tiver 10 anos ou mais de trabalho E no máximo 5 faltas, sua pontuação será 10 menos a quantidade de faltas.//
+//• Caso contrário, sua pontuação será 0.//
+        
+    for (int prontuario = 1; prontuario < 11; prontuario++)
             {
                 Console.WriteLine("Funcionário " + prontuario + " - Quantos anos de trabalho?");
                 int anos = (Convert.ToInt32(Console.ReadLine()));
