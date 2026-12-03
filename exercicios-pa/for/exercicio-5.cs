@@ -1,15 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace exercício_5
-{
-    internal class Program
-    {
-        static void Main(string[] args)
-        {
+//Escreva um programa que leia as notas de duas provas e de um trabalho para cada um dos 80 alunos de uma turma. Para cada aluno, o programa deve calcular e exibir a média aritmética final das três avaliações.//
             for (int alunos = 1; alunos < 81; alunos++)
             {
                 Console.WriteLine("Aluno " + alunos + " - Qual a nota da primeira prova?");
